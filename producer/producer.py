@@ -36,7 +36,7 @@ try:
             row['application_id'] = str(uuid.uuid4())
             row['event_time'] = datetime.now(timezone.utc).isoformat()
             batch.add(EventData(json.dumps(row)))
-
+            print(row)
         client.send_batch(batch)
         sent = sent + len(group)
         print('sent',sent)
