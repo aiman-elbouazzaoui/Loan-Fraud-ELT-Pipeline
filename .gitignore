@@ -2,3 +2,6 @@
 .env
 .venv/
 data/*.csv
+logs/
+target/
+dbt_packages/

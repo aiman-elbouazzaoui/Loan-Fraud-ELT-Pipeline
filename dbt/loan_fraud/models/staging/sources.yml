@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    database: LOAN_FRAUD
+    schema: RAW
+    tables:
+      - name: loan_events
